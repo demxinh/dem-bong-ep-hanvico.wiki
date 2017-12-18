@@ -30,5 +30,8 @@ Không những vậy, công nghệ kháng khuẩn từ phân tử Nano bạc đ�
 ## Đệm bông ép Hanvico Nano Victoria
 
 Được sản xuất từ chất liệu vải Tencel cao cấp kết hợp cùng lớp đệm bông ép chống khuẩn, chiếc đệm bông ép cao cấp Nano Victoria sẽ giúp bạn luôn cảm nhận được sự mát mẻ khi mùa hè bước sang, thân nhiệt luôn được duy trì để bạn an tâm chìm vào giấc ngủ một cách ngon lành nhất.
-Đặc biệt, công nghệ in 3D đẹp mắt và vô cùng thông thoáng đã đem lại phần nhìn đẹp mắt cho sản phẩm này
+Đặc biệt, công nghệ in 3D đẹp mắt và vô cùng thông thoáng đã đem lại phần nhìn đẹp mắt cho sản phẩm này.
+
+Xem thêm: [2 chiếc đệm bông ép Hanvico Nano được khách hàng yêu thích](https://github.com/demxinh/dem-bong-ep-hanvico/wiki/2-chi%E1%BA%BFc-%C4%91%E1%BB%87m-b%C3%B4ng-%C3%A9p-Hanvico-Nano-%C4%91%C6%B0%E1%BB%A3c-kh%C3%A1ch-h%C3%A0ng-y%C3%AAu-th%C3%ADch)
+
 Trên đây chính là những chiếc đệm bông ép kháng khuẩn cao cấp của Hanvico mà bạn nên lựa chọn để thay đổi chất lượng giấc ngủ của cả gia đình mình. Hiện tại Đệm Xinh - hệ thống phân phối chăn ga gối đệm cao cấp chính hãng lớn nhất Hà Nội đang phân phối chính hãng dòng đệm này. Hãy nhanh chóng liên hệ tới Hotline 18001051 để được tư vấn đầy đủ, miễn phí.
