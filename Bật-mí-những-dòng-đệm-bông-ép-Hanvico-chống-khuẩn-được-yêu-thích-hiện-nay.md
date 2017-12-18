@@ -17,7 +17,7 @@ Chiếc đệm bông ép Hanvico thế hệ mới này được mệnh danh là 
 ![ĐỆM HANVICO GẤM CHỐNG KHUẨN](https://demxinh.vn/dem/photo/2016/10/gam-hanvico-600x400.jpg)
 
 Phần vỏ của chiếc đệm này làm từ chất liệu gấm cao cấp được nhập khẩu từ Hàn Quốc. Đây cũng là chất liệu được ứng dụng nhiều  trong sản xuất chăn ga gối đệm cao cấp hiện nay do có khả năng kháng cháy kết hợp với việc chống thấm nước để bảo vệ chiếc đệm này khỏi các tác nhân xấu trong môi trường sống hàng ngày xung quanh chúng ta như ẩm mốc, bụi bẩn.
-Đặc biệt, phần lõi [đệm bông ép Hanvico gấm chống khuẩn](https://demxinh.vn/category/dem-bong-ep/dem-bong-ep-hanvico/) còn có thêm 1 lớp phân tử Nano bạc để hạn chế vi khuẩn, bụi bẩn ám vào đệm. Những phân tử Nano bạc này cũng là chọn lựa lý tưởng trong điều kiện môi trường sống xung quanh bị ô nhiễm nghiêm trọng bởi chúng sẽ góp công lớn vào việc sàng lọc không khí trong phòng ngủ đem lại không gian xanh và trong lành tuyệt đối cho căn phòng nghỉ ngơi của gia đình bạn.
+Đặc biệt, phần lõi [đệm bông ép Hanvico](https://hanvico.org/san-pham/dem-bong-ep-hanvico.html) gấm chống khuẩn còn có thêm 1 lớp phân tử Nano bạc để hạn chế vi khuẩn, bụi bẩn ám vào đệm. Những phân tử Nano bạc này cũng là chọn lựa lý tưởng trong điều kiện môi trường sống xung quanh bị ô nhiễm nghiêm trọng bởi chúng sẽ góp công lớn vào việc sàng lọc không khí trong phòng ngủ đem lại không gian xanh và trong lành tuyệt đối cho căn phòng nghỉ ngơi của gia đình bạn.
 Một lý do nữa khiến chiếc đệm này nhận được nhiều sự chú ý của mọi người chính là thiết kế 3 tấm thích hợp cho việc vệ sinh và chuyển qua nhiều không gian khác nhau mà không mất nhiều thời gian, công sức.
 
 ## Đệm bông ép Hanvico PE - Nano
